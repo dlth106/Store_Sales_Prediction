@@ -70,7 +70,6 @@ Users can enter features such as:
 
 - Item Weight
 - Item Fat Content
-- Item Visibility
 - Item Type
 - Item MRP
 - Outlet Size
